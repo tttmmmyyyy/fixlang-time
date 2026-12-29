@@ -1,2 +1,4 @@
-lib.o : lib.c
-	gcc -o lib.o -c lib.c
+%.native.o : %.c
+	gcc -o $@ -c $<
+%.wasm.o : %.c
+	emcc -o $@ -c $<

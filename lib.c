@@ -91,3 +91,12 @@ int64_t fixtime_timegmlocal(uint8_t is_local, int64_t *data)
     }
     return (int64_t)ret;
 }
+
+int fixtime_supports_set_timezone()
+{
+#if defined(__EMSCRIPTEN__)
+    return 0;
+#else
+    return 1;
+#endif
+}
