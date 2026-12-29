@@ -1,6 +1,6 @@
 # Time
 
-Defined in time@2.0.1
+Defined in time@3.0.0
 
 This module provides functions related to time and date.
 
